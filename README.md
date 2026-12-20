@@ -1,7 +1,7 @@
 # Hi, I'm Juan Diego Peña Mayorga 👋
 
-Bioengineer with an **M.Sc. in Artificial Intelligence** and an **M.Sc. in Systems and Computing Engineering (cum laude)**, based in Bogotá, Colombia.
-I build ML systems end to end: from models to production pipelines that are observable and automated.
+Senior Support & Reliability Engineer (AI Ops) based in Bogotá, Colombia. Bioengineer with an **M.Sc. in Artificial Intelligence (Cum Laude)** and an **M.Sc. in Systems and Computing Engineering**.
+I keep production systems healthy and observable, and I'm levelling up as a developer by building small, tested services in **Python/FastAPI** and **Go**.
 
 ### 🛠️ Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -15,7 +15,10 @@ I build ML systems end to end: from models to production pipelines that are obse
 
 ### 🚀 Projects
 - **[NET8AutomatedReports](https://github.com/JuanDiegoPenaMayorga/NET8AutomatedReports)**: .NET 8 app that runs SQL queries, exports them to Excel and emails them on a schedule.
-- **fastapi-observability-stack** *(in progress)*: FastAPI service with Prometheus metrics, Grafana dashboards and alerts, all in Docker Compose.
+- **[fastapi-observability-stack](https://github.com/JuanDiegoPenaMayorga/fastapi-observability-stack)** *(v1.0.0)*: FastAPI service with RED metrics in Prometheus, a pre-provisioned Grafana dashboard and a 5xx alert tested in CI with promtool, all in Docker Compose.
+
+### 🔨 Currently building
+- **[trace-me-if-you-can](https://github.com/JuanDiegoPenaMayorga/trace-me-if-you-can)** *(in progress)*: a Go service I'm building step by step, with health checks, Prometheus metrics and Docker.
 
 ### 🎯 Interests
 AI applied to health · MLOps · Observability · Automation
