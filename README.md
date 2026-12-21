@@ -29,7 +29,7 @@ On my own time I build backend services in **FastAPI** and **Go**, shipped with 
 |---|---|---|
 | **[fastapi-observability-stack](https://github.com/JuanDiegoPenaMayorga/fastapi-observability-stack)** `v1.0.0` | RED metrics, a pre-provisioned Grafana dashboard and a 5xx alert unit-tested with promtool in CI. One `docker compose up`. | Python · FastAPI · Prometheus · Grafana · Docker · GitHub Actions |
 | **[trace-me-if-you-can](https://github.com/JuanDiegoPenaMayorga/trace-me-if-you-can)** 🚧 | Event-driven services with distributed tracing across Go and Python, released with Conventional Commits and SemVer. | Go · FastAPI · NATS · OpenTelemetry · Grafana LGTM |
-| **[NET8AutomatedReports](https://github.com/JuanDiegoPenaMayorga/NET8AutomatedReports)** | Replaced broken internal PowerShell reports at a previous job: runs SQL queries, exports them to Excel and emails them on a schedule. | C# · .NET 8 · SQL |
+| **[NET8AutomatedReports](https://github.com/JuanDiegoPenaMayorga/NET8AutomatedReports)** | Replaces internal PowerShell reports: runs SQL queries, exports them to Excel and emails them on a schedule. | C# · .NET 8 · SQL |
 
 ## 🧭 How I work
 
